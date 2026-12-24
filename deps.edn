@@ -1,5 +1,5 @@
 {:paths ["src"]
- :deps {org.clojure/clojure {:mvn/version "1.12.6"}
+ :deps {org.clojure/clojure {:mvn/version "1.12.8"}
         org.clojure/core.async {:mvn/version "1.9.865"}
 
         ;; yggdrasil — HLC-coordinated multi-store versioning (snapshot/branch/merge).
@@ -7,16 +7,16 @@
 
         ;; Storage backends the adapters wrap. Published coords (no forks) so the
         ;; jar resolves standalone; a host may override datalevin with a fork.
-        org.replikativ/datahike {:mvn/version "0.8.1910"}
-        datalevin/datalevin {:mvn/version "1.2.5"}
-        org.replikativ/proximum {:mvn/version "0.1.38"}
-        org.replikativ/konserve {:mvn/version "0.9.399"}
+        org.replikativ/datahike {:mvn/version "0.8.2051"}
+        datalevin/datalevin {:mvn/version "1.2.13"}
+        org.replikativ/proximum {:mvn/version "0.1.51"}
+        org.replikativ/konserve {:mvn/version "0.9.426"}
 
         ;; hive-dsl — Result/rescue DSL (workspace late-bind seam).
         io.github.hive-agi/hive-dsl {:mvn/version "0.8.4"}
 
         ;; malli — value-object schemas at the coordination seams (schema ns).
-        metosin/malli {:mvn/version "0.20.3"}
+        metosin/malli {:mvn/version "0.20.4"}
 
         com.taoensso/timbre {:mvn/version "6.8.0"}}
 
