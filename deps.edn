@@ -13,7 +13,7 @@
         org.replikativ/konserve {:mvn/version "0.9.426"}
 
         ;; hive-dsl — Result/rescue DSL (workspace late-bind seam).
-        io.github.hive-agi/hive-dsl {:mvn/version "0.8.4"}
+        io.github.hive-agi/hive-dsl {:mvn/version "0.8.6"}
 
         ;; malli — value-object schemas at the coordination seams (schema ns).
         metosin/malli {:mvn/version "0.20.4"}
@@ -29,8 +29,8 @@
                        ;; schema-driven free coverage: a malli schema drives
                        ;; property + mutation facets with no hand-written
                        ;; generator/oracle/mutant (hive-schemas.test).
-                       io.github.hive-agi/hive-test    {:mvn/version "0.6.3"}
-                       io.github.hive-agi/hive-schemas {:mvn/version "0.2.6"}}
+                       io.github.hive-agi/hive-test    {:mvn/version "0.6.4"}
+                       io.github.hive-agi/hive-schemas {:mvn/version "0.2.7"}}
          :main-opts ["-m" "cognitect.test-runner"]
          :exec-fn cognitect.test-runner.api/test
          :jvm-opts ["--add-modules=jdk.incubator.vector"]}
